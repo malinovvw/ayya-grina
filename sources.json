@@ -1,0 +1,25 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/ayya/46800135584/",
+  "name": "АйЯ",
+  "address": "Москва, ул. Грина, 1, корп. 1",
+  "phone": "+7 (960) 543-48-48",
+  "hours": "Ежедневно 10:00–21:00",
+  "confirmedFeatures": [
+    "Парикмахерская",
+    "Маникюр",
+    "Педикюр"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/20994058/2a000001a172ada194ec4a914be43d4afc92/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/15128260/2a000001a172ada0d3752dab35fd4628abac/XXL_height"
+    }
+  ],
+  "logo": "https://avatars.mds.yandex.net/get-altay/17743308/2a0000019ee51a59f7491d70ebdc5bbf67db/S",
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
